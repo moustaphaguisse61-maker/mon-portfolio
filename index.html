@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio | Moustapha Guisse</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Icônes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    .tech-bg {
+      background-color: #f8fafc;
+      background-image:
+        radial-gradient(circle at 1px 1px, rgba(59,130,246,0.15) 1px, transparent 0),
+        linear-gradient(to right, rgba(59,130,246,0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(59,130,246,0.08) 1px, transparent 1px);
+      background-size: 40px 40px, 40px 40px, 40px 40px;
+    }
+  </style>
+</head>
+<body class="text-gray-800">
+
+  <header class="fixed w-full top-0 bg-white/80 backdrop-blur shadow z-50">
+    <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+      <h1 class="font-bold text-xl text-blue-600">MG</h1>
+      <nav class="space-x-4">
+        <a href="#home" class="hover:text-blue-600">Accueil</a>
+        <a href="#about" class="hover:text-blue-600">À propos</a>
+        <a href="#skills" class="hover:text-blue-600">Compétences</a>
+        <a href="#projects" class="hover:text-blue-600">Projets</a>
+        <a href="#contact" class="hover:text-blue-600">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="tech-bg min-h-screen flex items-center justify-center pt-20">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-8 items-center">
+
+      <div class="flex justify-center">
+        <img src="https://images.unsplash.com/photo-1605902711622-cfb43c44367f?q=80&w=600&auto=format&fit=crop"
+             alt="Profil"
+             class="w-64 h-64 object-cover rounded-full shadow-lg border-4 border-blue-500">
+      </div>
+
+      <div class="text-center md:text-left">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          Moustapha <span class="text-blue-600">Guisse</span>
+        </h2>
+        <p class="text-lg mb-6 text-gray-600">
+           Etudiant en Genie Informatique
+        </p>
+
+        <div class="flex justify-center md:justify-start space-x-4 text-2xl">
+          <a href="#" class="text-pink-500 hover:scale-110 transition"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-blue-400 hover:scale-110 transition"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-yellow-400 hover:scale-110 transition"><i class="fab fa-snapchat"></i></a>
+          <a href="#" class="text-green-500 hover:scale-110 transition"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+   <section id="about" class="container mx-auto px-6 py-20">
+    <h2 class="text-4xl font-bold text-center mb-10 text-indigo-700">À PROPOS</h2>
+    <p class="text-center max-w-3xl mx-auto text-lg">
+Je suis étudiant en <span class="font-semibold text-indigo-600">informatique</span>,
+    passionné par le développement web et les nouvelles technologies.
+    Mon parcours m'a permis d'acquérir de solides bases en programmation
+    et en conception d'interfaces web modernes.
+    <br><br>
+    Je maîtrise les technologies du web frontend telles que
+    <span class="font-semibold">HTML</span> pour la structure,
+    <span class="font-semibold">Tailwind CSS</span> pour le design responsive
+    et <span class="font-semibold">Java</span> pour la programmation et la logique.
+    <br><br>
+    Mon objectif est de devenir un <span class="font-semibold text-indigo-600">
+    développeur web professionnel</span>, capable de créer des applications
+    performantes, accessibles et adaptées aux besoins des utilisateurs    </p>
+  </section>
+  <section id="formation" class="py-20 bg-white">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center mb-10 text-indigo-700">FORMATION</h2>
+    <div class="space-y-6">
+      <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold text-indigo-600">Baccalauréat</h3>
+        <p class="text-gray-700">Année : <span class="font-medium">2023</span></p>
+      </div>
+      <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold text-indigo-600">Université Cheikh Anta Diop (UCAD)</h3>
+        <p class="text-gray-700">
+          Niveau : <span class="font-medium">Troisième année</span><br>
+          Domaine : <span class="font-medium">Anglais</span>
+        </p>
+      </div>
+      <div class="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold text-indigo-600">Université UNIPRO</h3>
+        <p class="text-gray-700">
+          Diplôme : <span class="font-medium">Licence 2 en Informatique</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="skills" class="bg-white py-20">
+    <h2 class="text-4xl font-bold text-center mb-12 text-indigo-700">COMPETENCES</h2>
+    <div class="container mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
+      <div class="bg-indigo-50 p-6 rounded-xl shadow text-center">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png"
+             alt="HTML"
+             class="w-16 h-16 mx-auto mb-4">
+        <p class="font-semibold text-indigo-700">HTML</p>
+      </div>
+      <div class="bg-indigo-50 p-6 rounded-xl shadow text-center">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png"
+             alt="CSS"
+             class="w-16 h-16 mx-auto mb-4">
+        <p class="font-semibold text-indigo-700">CSS</p>
+      </div>
+      <div class="bg-indigo-50 p-6 rounded-xl shadow text-center">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732245.png"
+             alt="Tailwind"
+             class="w-16 h-16 mx-auto mb-4">
+        <p class="font-semibold text-indigo-700">Tailwind CSS</p>
+      </div>
+      <div class="bg-indigo-50 p-6 rounded-xl shadow text-center">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png"
+             alt="JavaScript"
+             class="w-16 h-16 mx-auto mb-4">
+        <p class="font-semibold text-indigo-700">JavaScript</p>
+      </div>
+    </div>
+  </section>
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+             alt="Java" class="w-20 h-20 mx-auto mb-4">
+        <h4 class="font-semibold text-lg"></h4>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+             alt="Git" class="w-20 h-20 mx-auto mb-4">
+        <h4 class="font-semibold text-lg"></h4>
+      </div>
+    </div>
+  </div>
+</section>
+ <section id="experience" class="container mx-auto px-6 py-20">
+    <h2 class="text-4xl font-bold text-center mb-12 text-indigo-700">
+      EXPERIENCES PROFESSIONNELLES
+    </h2>
+    <div class="grid md:grid-cols-2 gap-10">
+      <div class="bg-white rounded-xl shadow overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f"
+             alt="Projet académique"
+             class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl mb-2">PROJETS ACADEMIQUE</h3>
+          <p>
+          EXCEL
+          WORLD
+          POWER POINT
+
+          </p>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl shadow overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+             alt="Projet personnel"
+             class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl mb-2">Projet Personnel</h3>
+          <p>
+            Création de projets frontend personnels pour améliorer mes compétences comme html java tailwind
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="projects" class="bg-white py-20">
+    <h2 class="text-4xl font-bold text-center mb-12 text-indigo-700">PROJETS</h2>
+
+    <div class="container mx-auto px-6 grid md:grid-cols-2 gap-10">
+
+      <div class="bg-indigo-50 rounded-xl shadow p-6">
+        <h3 class="font-bold text-xl mb-2">Portfolio Personnel</h3>
+        <p class="mb-4">
+          Portfolio responsive réalisé avec HTML et Tailwind CSS.
+        </p>
+        <a href="#" class="text-indigo-600 font-semibold">Voir le projet →</a>
+      </div>
+
+        </p>
+      </div>
+
+    </div>
+  </section>
+  <section id="contact"
+    class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white py-20">
+    <h2 class="text-4xl font-bold text-center mb-10">Contact</h2>
+
+    <form class="max-w-lg mx-auto px-6 space-y-4">
+      <input type="text" placeholder="Nom"
+        class="w-full p-4 rounded text-black-800">
+      <input type="email" placeholder="Email"
+        class="w-full p-4 rounded text-black-800">
+      <textarea placeholder="Message"
+        class="w-full p-4 rounded text-black-800"></textarea>
+      <button
+        class="w-full bg-white text-indigo-600 py-3 rounded-full font-bold hover:scale-105 transition">
+        Envoyer
+      </button>
+
+  </section>
+
+  <footer class="bg-gray-900 text-white text-center p-4">
+    <p>© 2026 Moustapha Guisse — Mon portfolio</p>
+  </footer>
+
+</body>
+</html>
